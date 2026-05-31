@@ -1,0 +1,3 @@
+cd backend
+venv\Scripts\activate   # 或 source venv/bin/activate
+python -m uvicorn main:app --reload
